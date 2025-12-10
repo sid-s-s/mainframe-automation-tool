@@ -1,0 +1,14 @@
+{
+  "name": "mainframe-automation-tool",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "concurrently \"npm run dev -w apps/api\" \"npm run dev -w apps/web\" \"npm run dev -w packages/mainframe-mock\""
+  },
+  "devDependencies": {
+    "concurrently": "^8.0.0"
+  }
+}
